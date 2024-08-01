@@ -1,5 +1,7 @@
 """Processes .jsonl result files and aggregates them."""
 
+import utils.transport
+import utils.session
 import argparse
 from collections import namedtuple
 from datetime import datetime
